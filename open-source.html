@@ -189,7 +189,7 @@
     </tbody>
   </table></div>
 
-  <h2>GiVo Server</h2>
+  <h2 id="givo-server">GiVo Server</h2>
   <p>GiVo Server, the free DVR companion you download from this site, is our own
   program. Each download also carries the third-party programs below. GiVo Server
   starts them as separate programs and does not build them into its own code; each
@@ -199,19 +199,31 @@
   <div class="gtable"><table>
     <thead><tr><th>Program</th><th>Version</th><th>Downloads</th><th>License</th><th>Source</th></tr></thead>
     <tbody>
-      <tr><td>FFmpeg (ffmpeg, ffprobe)</td><td>8.1.1: the evermeet.cx build on Intel, the martin-riedl.de build on Apple silicon</td><td>macOS</td><td>GPL-3.0-or-later (built with <code>--enable-gpl --enable-version3</code>)</td><td><a href="https://ffmpeg.org/releases/ffmpeg-8.1.1.tar.xz" target="_blank" rel="noopener">FFmpeg 8.1.1</a> · <a href="https://git.martin-riedl.de/ffmpeg/build-script" target="_blank" rel="noopener">martin-riedl.de build script</a> · <a href="https://evermeet.cx/ffmpeg/" target="_blank" rel="noopener">evermeet.cx</a></td></tr>
-      <tr><td>FFmpeg (ffmpeg, ffprobe)</td><td>N-124941-g54749da98a, a BtbN static build</td><td>Windows x64</td><td>GPL-3.0-or-later</td><td><a href="https://github.com/FFmpeg/FFmpeg/tree/54749da98a" target="_blank" rel="noopener">FFmpeg at 54749da98a</a> · <a href="https://github.com/BtbN/FFmpeg-Builds" target="_blank" rel="noopener">BtbN/FFmpeg-Builds</a></td></tr>
-      <tr><td>FFmpeg (ffmpeg, ffprobe)</td><td>N-125365-g9a01c1cb6a, BtbN release autobuild-2026-06-30-13-34</td><td>Windows ARM64</td><td>GPL-3.0-or-later</td><td><a href="https://github.com/BtbN/FFmpeg-Builds/releases/tag/autobuild-2026-06-30-13-34" target="_blank" rel="noopener">BtbN release</a> · <a href="https://github.com/FFmpeg/FFmpeg/tree/9a01c1cb6a" target="_blank" rel="noopener">FFmpeg at 9a01c1cb6a</a></td></tr>
-      <tr><td>FFmpeg (ffmpeg, ffprobe)</td><td>the Debian 12 (bookworm) package</td><td>Docker image</td><td>GPL (Debian's build)</td><td><a href="https://sources.debian.org/src/ffmpeg/" target="_blank" rel="noopener">sources.debian.org</a></td></tr>
-      <tr><td>Comskip</td><td>0.83.001, commit <code>a140b6a</code>, built by us without changes, with FFmpeg 7.1.1 (decode only, LGPL-2.1-or-later), argtable 2.13 and zlib</td><td>macOS, Linux, Docker image, Windows ARM64</td><td>GPL-2.0</td><td><a href="https://github.com/erikkaashoek/Comskip/tree/a140b6ac8bc8f596729e9052819affc779c3b377" target="_blank" rel="noopener">erikkaashoek/Comskip at a140b6a</a> · <a href="https://ffmpeg.org/releases/ffmpeg-7.1.1.tar.xz" target="_blank" rel="noopener">FFmpeg 7.1.1</a> · <a href="https://downloads.sourceforge.net/project/argtable/argtable/argtable-2.13/argtable2-13.tar.gz" target="_blank" rel="noopener">argtable 2.13</a> · <a href="https://zlib.net/fossils/zlib-1.3.2.tar.gz" target="_blank" rel="noopener">zlib 1.3.2</a></td></tr>
-      <tr><td>Comskip</td><td>0.82.012, the author's own Windows build, unchanged</td><td>Windows x64</td><td>GPL-2.0</td><td><a href="http://www.kaashoek.com/comskip/" target="_blank" rel="noopener">kaashoek.com/comskip</a> · <a href="https://github.com/erikkaashoek/Comskip" target="_blank" rel="noopener">erikkaashoek/Comskip</a></td></tr>
-      <tr><td>whisper.cpp (whisper-cli)</td><td>v1.9.1, built by us for macOS (Apple silicon) and Linux; the official v1.9.1 release on Windows x64 and the official b5454 release on Windows ARM64</td><td>all downloads</td><td>MIT</td><td><a href="https://github.com/ggml-org/whisper.cpp/tree/v1.9.1" target="_blank" rel="noopener">whisper.cpp v1.9.1</a> · <a href="https://github.com/ggml-org/whisper.cpp/tree/b5454" target="_blank" rel="noopener">b5454</a></td></tr>
+      <tr><td>FFmpeg (ffmpeg, ffprobe)</td><td>8.1.1, built by us with Martin Riedl's build script, for Apple silicon and Intel in one file. The Intel half has no rav1e (one of the AV1 encoders); GiVo Server does not use it</td><td>macOS</td><td>GPL-3.0-or-later (built with <code>--enable-gpl --enable-version3</code>)</td><td><a href="https://ffmpeg.org/releases/ffmpeg-8.1.1.tar.bz2" target="_blank" rel="noopener">FFmpeg 8.1.1</a> · <a href="https://git.martin-riedl.de/ffmpeg/build-script/src/commit/05581a45b70c22f8b03a3ce51c577fb6ccc64d56" target="_blank" rel="noopener">Martin Riedl's build script at 05581a4</a> · <a href="https://github.com/gjdigitaldev/givo-server-build-scripts" target="_blank" rel="noopener">our build scripts</a></td></tr>
+      <tr><td>FFmpeg (ffmpeg, ffprobe)</td><td>N-125365-g9a01c1cb6a, BtbN release autobuild-2026-06-30-13-34</td><td>Windows x64 and ARM64</td><td>GPL-3.0-or-later</td><td><a href="https://github.com/BtbN/FFmpeg-Builds/releases/tag/autobuild-2026-06-30-13-34" target="_blank" rel="noopener">BtbN release</a> · <a href="https://github.com/FFmpeg/FFmpeg/tree/9a01c1cb6a" target="_blank" rel="noopener">FFmpeg at 9a01c1cb6a</a></td></tr>
+      <tr><td>FFmpeg (ffmpeg, ffprobe)</td><td>the Debian 12 (bookworm) package</td><td>Docker image</td><td>GPL (Debian's build)</td><td><a href="https://sources.debian.org/src/ffmpeg/" target="_blank" rel="noopener">sources.debian.org</a> · <a href="https://github.com/gjdigitaldev/givo-server-build-scripts/releases" target="_blank" rel="noopener">our copy, with the image's other GPL packages</a></td></tr>
+      <tr><td>Comskip</td><td>0.83.001, commit <code>a140b6a</code>, built by us without changes, with FFmpeg 7.1.1 (decode only, LGPL-2.1-or-later), argtable 2.13 and zlib</td><td>macOS, Linux, Docker image, Windows x64 and ARM64</td><td>GPL-2.0</td><td><a href="https://github.com/erikkaashoek/Comskip/tree/a140b6ac8bc8f596729e9052819affc779c3b377" target="_blank" rel="noopener">erikkaashoek/Comskip at a140b6a</a> · <a href="https://ffmpeg.org/releases/ffmpeg-7.1.1.tar.xz" target="_blank" rel="noopener">FFmpeg 7.1.1</a> · <a href="https://downloads.sourceforge.net/project/argtable/argtable/argtable-2.13/argtable2-13.tar.gz" target="_blank" rel="noopener">argtable 2.13</a> · <a href="https://zlib.net/fossils/zlib-1.3.2.tar.gz" target="_blank" rel="noopener">zlib 1.3.2</a></td></tr>
+      <tr><td>whisper.cpp (whisper-cli)</td><td>v1.9.1, built by us for macOS (Apple silicon), Linux and Windows (x64 and ARM64); on Windows x64, ggml picks the CPU code for the PC it runs on</td><td>all downloads</td><td>MIT</td><td><a href="https://github.com/ggml-org/whisper.cpp/tree/v1.9.1" target="_blank" rel="noopener">whisper.cpp v1.9.1</a></td></tr>
     </tbody>
   </table></div>
 
-  <p>The Windows builds of whisper.cpp also carry SDL2 (zlib License) on x64 and
-  Microsoft's OpenMP runtime (<code>libomp140</code>) on ARM64, as in the official
-  release files. No speech-recognition model is part of any download: GiVo Server
+  <p>The complete source code of the programs GiVo Server includes that we
+  build or pass on — FFmpeg for macOS and Windows, Comskip, on Linux the GNU C
+  Library inside Comskip and whisper-cli, and in the Docker image the Debian
+  packages under GPL-family licenses — is published with each release, together
+  with the scripts used to build them: see the
+  <a href="https://github.com/gjdigitaldev/givo-server-build-scripts/releases"
+  target="_blank" rel="noopener">release files of our build-scripts repository</a>,
+  one release per GiVo Server build. The FFmpeg for Windows that builds 91 to
+  101 included has its own release there, since its original builder no longer
+  publishes it.
+  For Comskip (GNU GPL version 2) we offer, for at least three years
+  after we last distribute a build, to give anyone its complete source code,
+  including the scripts used to build it, for no more than our cost of sending it:
+  write to <a href="mailto:support@givostreamapp.com">support@givostreamapp.com</a>.
+  Its copy in the release files is there for convenience.</p>
+
+  <p>No speech-recognition model is part of any download: GiVo Server
   downloads the one you pick from Hugging Face when you turn on automatic captions.</p>
 
   <p>GiVo Server is written in Go. The downloads are built with Go 1.26.4 (the Docker

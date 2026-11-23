@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "version": "1.0",
-  "build": 101,
-  "released": "2026-11-20",
-  "notes": "Recording rows and status messages no longer show provider addresses, logins or device ids. A portal that stops answering can no longer make another recording miss its start, quitting GiVo Server at a program boundary no longer leaves a recording running, and every download now includes the license files of the bundled programs.",
+  "build": 102,
+  "released": "2026-11-23",
+  "notes": "GiVo Server 1.0 (build 102). New: a native installer for Windows on ARM. Windows: Setup now tells you before it stops a recording or something being watched; shortcuts are made for every user of the PC, and a desktop shortcut you delete stays deleted after updates; on a PC with several Windows accounts, GiVo Server says when it already belongs to another account and does not start a second one unless you choose to; automatic captions now also work on PCs without the Microsoft Visual C++ runtime. Intel Macs: FFmpeg now uses the same secure-connection library as on Apple silicon, so streams that require TLS 1.3 open, and streams that offer only TLS 1.0, TLS 1.1 or 3DES no longer do. Commercial skip: a break could start at the very beginning of a program and skip its opening scene, which is fixed; break ends now land closer to the first frame of the program; breaks in recordings you already have are checked again in the background after the update, one recording per hour while nothing is recording, and only if commercial detection is turned on. Recording: the limit for recordings at the same time now also holds when two recordings start in the same instant. All platforms: an address of a kind GiVo Server cannot record or cast is refused with a clear message. Source code for the programs included: see https://givostreamapp.com/open-source.html#givo-server",
   "downloads": {
-    "macos": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.101/GiVo-Server-macOS-Universal.dmg",
-    "windows": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.101/GiVo-Server-Setup-x64.exe",
-
-    "linux-amd64": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.101/GiVo-Server-Linux-amd64.tar.gz",
-    "linux-arm64": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.101/GiVo-Server-Linux-arm64.tar.gz",
-    "docker": "ghcr.io/gjdigitaldev/givo-server:1.0.101"
+    "macos": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.102/GiVo-Server-macOS-Universal.dmg",
+    "windows": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.102/GiVo-Server-Setup-x64.exe",
+    "windows-arm64": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.102/GiVo-Server-Setup-arm64.exe",
+    "linux-amd64": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.102/GiVo-Server-Linux-amd64.tar.gz",
+    "linux-arm64": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.102/GiVo-Server-Linux-arm64.tar.gz",
+    "docker": "ghcr.io/gjdigitaldev/givo-server:1.0.102"
   },
   "sha256": {
-    "linux-amd64": "5016429b37c1d20efa19a2752783edcd9ccbfd9192ba912bb3d6ce96630db8b4",
-    "linux-arm64": "34b1bb86458a4f0d0e97a7f8f80c073ab75d034c8f46656c37fd3aff205b1dc1",
+    "linux-amd64": "13941a1c62a2ff5d5100d0bda359fbe1c5fe7ca16462ad44a8cdf9038aa3a233",
+    "linux-arm64": "a3d0d5346cd60d7e984fd741e38834ccdf928933b281c9a59a3389b12491f2b0",
 
-
-    "macos": "de7ceec177ad12e300a0f763075b8a9ba8e9b67723ceba25a6632acef7d76621",
-    "windows": "53cf708cacb5e9fbb9917fce58908d81d93149d5b326e74bbf114bc0732e0bca"
+    "windows-arm64": "e95de6446374db4923f8addc13e4b611ae44e28bd3df3df2096153771918f879",
+    "macos": "65b50f49f9882aee2aa3428cd9fdf52edce0c45a981f9ce31cd5bc7f888e5faf",
+    "windows": "6680ea1f00de801c8eb6e46106f22b5d34b47f752335edd977861077725a8ade"
   }
 }

@@ -682,6 +682,12 @@
   what's queued; delete an entry to cancel it. The DVR screen always shows your
   server's status — and a red <span class="key">OFFLINE</span> badge with usage
   meters when something needs attention.</p>
+  <p><strong>Rename a recording.</strong> Hold it and choose
+  <span class="key">Rename</span>. The new name shows on all your devices, and the
+  files on your server get it too. <span class="key">Use Original Name</span> brings
+  the old name back. You can also rename in the Recordings window of the GiVo Server
+  app on your Mac or PC. This needs GiVo Stream build 4031 and GiVo Server build
+  103.</p>
 
   <h3 id="commercial-skip">Commercial skip</h3>
   <p>With a paired GiVo Server, finished recordings can skip their ad breaks.
@@ -881,47 +887,62 @@
   far along the save is; when the percentage disappears, the copy is complete
   and ready to watch.</p>
 
-  <h3 id="simkl">Simkl</h3>
-  <p>Simkl keeps a record of the movies and shows you watch. Connect your Simkl
-  account and GiVo Stream keeps it up to date while you watch.</p>
+  <h3 id="simkl">Simkl and Trakt</h3>
+  <p>Simkl and Trakt keep a record of the movies and shows you watch. Connect
+  either one, or both, and GiVo Stream keeps them up to date while you watch.</p>
   <ol>
     <li>Go to <span class="key">Settings</span> → <span class="key">VOD</span> →
     <span class="key">VOD Settings</span> → <span class="key">Connected
-    Services</span> → <span class="key">Simkl</span> and choose
-    <span class="key">Connect to Simkl</span>.</li>
+    Services</span>, choose <span class="key">Simkl</span> or
+    <span class="key">Trakt</span>, then <span class="key">Connect to Simkl</span>
+    or <span class="key">Connect to Trakt</span>.</li>
     <li>GiVo Stream shows a code. Open the page it names on any phone or computer
-    (or scan the QR code), sign in to Simkl and enter the code.</li>
-    <li>Right after you connect, GiVo Stream offers to import your Simkl history,
-    so titles you've watched, where you paused and your ratings show up on the
-    matching titles in your library.</li>
+    (or scan the QR code), sign in to the service and enter the code.</li>
+    <li>Right after you connect, GiVo Stream offers to import your history from
+    that service, so titles you've watched, where you paused and your ratings show
+    up on the matching titles in your library.</li>
   </ol>
-  <p>Three switches on the Simkl page decide what goes to Simkl. All three start
-  on:</p>
+  <p>Three switches on each service's page decide what goes to it. All three
+  start on:</p>
   <ul>
     <li><strong>Record what I watch</strong> — a movie or episode is marked watched
-    on Simkl once you've played 90% of it, and where you paused is saved
+    on the service once you've played 90% of it, and where you paused is saved
     there.</li>
     <li><strong>Sync my Watchlist</strong> — adding to or removing from your
-    Watchlist reaches Simkl.</li>
+    Watchlist reaches the service.</li>
     <li><strong>Sync ratings</strong> — rate a title from 1 to 10 on its page, and
-    the rating goes to Simkl.</li>
+    the rating goes to the service.</li>
   </ul>
-  <p><strong>Your Simkl lists.</strong> Select the playlist name at the top of VOD
-  Home, switch to <span class="key">Connected Services</span> and choose Simkl.
-  Your Simkl lists then appear as rows on VOD Home and in the sidebar, matched to
-  the copies in your playlists. A title none of your playlists carry is shown
-  dimmed as <em>Not in your library</em>. If a title matched the wrong copy, open
-  it and choose <span class="key">Wrong title? Match manually</span>.</p>
+  <p><strong>Your Simkl and Trakt lists.</strong> Select the playlist name at the
+  top of VOD Home, switch to <span class="key">Connected Services</span> and choose
+  Simkl or Trakt. That service's lists then appear as rows on VOD Home and in the
+  sidebar, matched to the copies in your playlists. From Simkl: Watching, Plan to
+  Watch, Completed, Next, Aired, Favorites, Rated and Seen. From Trakt: your
+  Watchlist, Favorites, your own and liked lists, and Next, Aired, Rated and Seen.
+  A title none of your playlists carry is shown dimmed as <em>Not in your
+  library</em>. If a title matched the wrong copy, open it and choose
+  <span class="key">Wrong title? Match manually</span>.</p>
+  <p><strong>Continue Watching can follow a service.</strong> Open the menu beside
+  the Continue Watching title on VOD Home and pick GiVo Stream, Trakt or Simkl. The
+  Trakt and Simkl rows show what you paused there, movies included, and, while
+  VOD is open, pick up changes you make outside GiVo Stream within a few minutes
+  on Trakt and about 15 minutes on Simkl. Removing a paused title
+  from one of those rows deletes its saved position on that service.</p>
   <ul>
     <li><strong>Each device signs in once.</strong> The switches and Disconnect
     apply to the whole profile, on all its devices.</li>
     <li><strong>Changed your mind about the import?</strong>
     <span class="key">Remove imported marks</span> takes back the watched marks,
-    progress and ratings the import added, as long as you haven't changed them
-    since. <span class="key">Import Now</span> runs it again later.</li>
-    <li><strong>Disconnect from Simkl</strong> stops GiVo Stream updating Simkl on
-    all of the profile's devices. What's already on Simkl stays there.</li>
+    progress and ratings that service's import added, as long as you haven't
+    changed them since. A mark the other service's import also added stays.
+    <span class="key">Import Now</span> (or <span class="key">Import Again</span>)
+    runs the import later.</li>
+    <li><strong>Disconnect from Simkl</strong> or <strong>Disconnect from
+    Trakt</strong> stops GiVo Stream updating that service on all of the
+    profile's devices. What's already on Simkl or Trakt stays there.</li>
   </ul>
+  <p class="note">GiVo Stream uses Trakt but is not endorsed or certified by
+  Trakt.</p>
 
   <a class="chapter-end" href="#contents">↑ Back to contents</a>
 
@@ -1250,7 +1271,7 @@
       <tr><td>Playback</td><td>Audio &amp; Subtitles first (audio language, subtitle languages, Always Show Subtitles, caption appearance, OpenSubtitles), then four folders: Live Timeshift (buffer length, rewind and fast-forward jump sizes, Pre-Buffer Catchup), Player Controls, Channel Switching, and Advanced.</td></tr>
       <tr><td>Customization</td><td>Themes, Tab Bar (iPhone, iPad &amp; Mac), info-overlay elements and button mapping (Apple TV), channel zapping, overlay auto-hide timing, clock format, sounds.</td></tr>
       <tr><td>DVR</td><td>Enable DVR, server pairing and status, recordings, schedule, padding (chapter 6).</td></tr>
-      <tr><td>VOD</td><td>VOD Settings in seven folders: Playback, Video Player, Subtitles &amp; Captions, Home Screen, Artwork &amp; Info, Connected Services (Simkl), and Advanced (chapter 8).</td></tr>
+      <tr><td>VOD</td><td>VOD Settings in seven folders: Playback, Video Player, Subtitles &amp; Captions, Home Screen, Artwork &amp; Info, Connected Services (Simkl and Trakt), and Advanced (chapter 8).</td></tr>
       <tr><td>Sports Zone</td><td>Teams and leagues, data sources and Live Score Refresh, layouts, team images, logos and background (chapter 10).</td></tr>
       <tr><td>Catchup</td><td>Recent catchup history and per-channel time offsets (chapter 7).</td></tr>
       <tr><td>Reminders</td><td>Every scheduled reminder, in one list (chapter 11).</td></tr>

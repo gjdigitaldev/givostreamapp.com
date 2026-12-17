@@ -51,7 +51,7 @@
 
 <article>
   <h1>Privacy Policy</h1>
-  <p class="updated">Effective November 13, 2026 · Applies to the GiVo Stream app
+  <p class="updated">Effective December 17, 2026 · Applies to the GiVo Stream app
   (iOS, iPadOS, tvOS, macOS) and the GiVo Server app (macOS, Windows, Linux, and
   Docker), published by GJ Digital LLC.</p>
 
@@ -101,11 +101,12 @@
   <h3>Guide data and viewing</h3>
   <p>Program-guide (EPG) data is downloaded from the source you configure and
   cached on-device. What you watch, your favorites, and your timeshift buffer
-  exist only on your device (and in your private iCloud if you turn on sync),
-  unless you connect a Simkl or Trakt account (see <em>Optional services</em> below).
-  We have no way to see any of it — unless recent activity appears in a
-  diagnostic report you choose to send us (see <em>Optional diagnostics you
-  can send us</em> below).</p>
+  stay on your devices, in your own private iCloud if you turn on sync, and on
+  your own computer if you use GiVo Server. If you connect a Simkl or Trakt
+  account, that service receives what you watch, rate and add to your Watchlist
+  (see <em>Optional services</em> below). We have no way to see any of it —
+  unless recent activity appears in a diagnostic report you choose to send us
+  (see <em>Optional diagnostics you can send us</em> below).</p>
 
   <h3>DVR recordings</h3>
   <p>If you use GiVo Server, recordings are written to a folder on your own
@@ -121,11 +122,15 @@
   subtitles on a recording or saved video or turn on its Auto-Fetch (it may
   send a fingerprint, or hash, of the saved file to find an exact match); and
   Hugging Face, to download speech-recognition models only if you turn on its
-  automatic captions.</p>
+  automatic captions. To find titles from Simkl or Trakt in your playlists, the
+  app may send their names and years to your own GiVo Server as search
+  requests; they are not sent to us.</p>
 
   <h3>iCloud sync</h3>
   <p>Sync is off until you turn it on. When enabled, settings such as
-  playlists (with their logins), favorites, and service keys sync between your
+  playlists (with their logins), favorites, your VOD library (Watchlist,
+  progress and watched state, with the title matches and episode details that
+  keep it the same on every device), and service keys sync between your
   devices through your personal iCloud account (Apple CloudKit, private
   database). This data is governed by Apple's privacy terms, is encrypted in
   transit, and is accessible only to your Apple Account — not to us. If you
@@ -177,10 +182,12 @@
   titles, years, season and episode numbers and ids of the titles whose pages
   you open (to match them) and of what you play or mark as watched or
   unwatched, your playback progress and when you finish, the Watchlist changes,
-  list moves (such as Remove from Continue Watching) and ratings you choose to
-  sync, a title you search for when you correct a match, and requests to read
-  your Simkl account name, lists, history, ratings and paused positions so they
-  can be shown and imported. This goes from your device straight to your Simkl
+  list moves and deletions of saved playback positions (when you use Remove
+  from Continue Watching) and ratings you choose to sync, a title you search
+  for when you correct a match, and requests to read your Simkl account name
+  and plan, the times of your latest activity, lists, history, ratings and
+  paused positions so they can be shown and imported. This goes from your
+  device straight to your Simkl
   account; we do not receive it, except in a diagnostic report you choose to
   send (see <em>Optional diagnostics you can send us</em> below). The app shows
   your Simkl account name ("Connected as …"). With iCloud sync on, the
@@ -202,22 +209,30 @@
   you search for when you correct a match); for what you play or mark as
   watched or unwatched, its ids with season and episode numbers, your playback
   progress and when you finish; and the Watchlist additions and removals,
-  ratings of movies, shows and episodes, and Remove from Continue Watching that
-  you choose to sync. It also reads your Trakt account name, watch history,
-  playback progress, Watchlist, ratings, your own, liked and smart lists, your
-  progress in shows and your calendar of upcoming episodes, so they can be shown
-  and imported. This goes from your device straight to your Trakt account; we
-  do not receive it, except in a diagnostic report you choose to send (see
-  <em>Optional diagnostics you can send us</em> below). The app shows your
-  Trakt account name, and with iCloud sync on, the profile's iCloud record
-  carries it and the fact that this device is connected. The sign-in token is
-  kept in this device's Keychain and is never synced; a new install of the app
-  starts disconnected. The app keeps the Trakt lists it read on your devices
-  until you disconnect. Disconnect from Trakt (VOD Settings › Connected
-  Services) stops it on every device of that profile and removes the sign-in,
-  the updates not yet sent and the stored Trakt lists; you choose whether to
-  keep what you imported. To delete what Trakt holds, use your Trakt account
-  settings; Trakt's privacy policy applies to what it receives.</p>
+  ratings of movies, shows and episodes, and deletions of saved playback
+  positions (when you use Remove from Continue Watching) that you choose to
+  sync. It also reads your Trakt account name and plan (whether the account is
+  VIP) when you sign in and when the app starts, your account's watch counts,
+  the times of your latest activity, and your watch history, playback
+  progress, Watchlist, favorites, ratings, your own, liked and smart lists,
+  your progress in shows and your calendar of upcoming episodes, so they can
+  be shown and imported. This goes from your device straight to your Trakt
+  account; we do not receive it, except in a diagnostic report you choose to
+  send (see <em>Optional diagnostics you can send us</em> below). The app
+  shows your Trakt account name ("Connected as …"). With iCloud sync on, the
+  profile's iCloud record carries that name and the fact that this device is
+  connected, so your other devices on that profile, and people you share the
+  profile with, can see it. The sign-in token is kept in this device's
+  Keychain and is never synced; a new install of the app starts disconnected.
+  Nothing is sent to Trakt before you connect. The app keeps the Trakt lists
+  it read on your devices until you disconnect. Disconnect from Trakt (VOD
+  Settings › Connected Services) stops it on every device of that profile and
+  removes the sign-in, the updates not yet sent and the stored Trakt lists;
+  each of those devices also asks Trakt to end its sign-in. You choose whether
+  to keep what you imported. To delete what Trakt holds, use your Trakt
+  account settings; Trakt's privacy policy applies to what it receives.</p>
+  <p>Depending on your privacy settings at Trakt or Simkl, other people there
+  may see what you watch.</p>
   <p><strong>Sports Zone data sources — only with your own key.</strong>
   Sports Zone is off by default and works without any data source. If you add
   a source (TheSportsDB, API-Sports, BALLDONTLIE, football-data.org,

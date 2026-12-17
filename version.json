@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "version": "1.0",
-  "build": 102,
-  "released": "2026-11-23",
-  "notes": "GiVo Server 1.0 (build 102). New: a native installer for Windows on ARM. Windows: Setup now tells you before it stops a recording or something being watched; shortcuts are made for every user of the PC, and a desktop shortcut you delete stays deleted after updates; on a PC with several Windows accounts, GiVo Server says when it already belongs to another account and does not start a second one unless you choose to; automatic captions now also work on PCs without the Microsoft Visual C++ runtime. Intel Macs: FFmpeg now uses the same secure-connection library as on Apple silicon, so streams that require TLS 1.3 open, and streams that offer only TLS 1.0, TLS 1.1 or 3DES no longer do. Commercial skip: a break could start at the very beginning of a program and skip its opening scene, which is fixed; break ends now land closer to the first frame of the program; breaks in recordings you already have are checked again in the background after the update, one recording per hour while nothing is recording, and only if commercial detection is turned on. Recording: the limit for recordings at the same time now also holds when two recordings start in the same instant. All platforms: an address of a kind GiVo Server cannot record or cast is refused with a clear message. Source code for the programs included: see https://givostreamapp.com/open-source.html#givo-server",
+  "build": 103,
+  "released": "2026-12-17",
+  "notes": "GiVo Server 1.0 (build 103). New: rename a recording. Choose Rename in the Recordings window on your Mac or PC, or hold the recording in GiVo Stream (build 4031 or later); its files get the new name too, and Use Original Name brings the old one back. Recording: on many channels, when the connection drops, the recording now carries on without the part the provider sends a second time, and its notes say when something may be missing. Recordings you already have are checked in the background, and repeated parts are removed when that can be done exactly; the original is kept for 7 days. Accounts that allow one stream at a time: recordings now go first, and back-to-back recordings start one after the other. Home network: when your server's address changes, GiVo Stream 4031 finds it again by itself. Recordings folder: a recording is no longer removed from your list because its drive is unplugged or doesn't answer. Mac: an update message no longer stops the rest of the app from responding. Security: web pages open on the same computer can no longer control GiVo Server. Source code for the programs included: see https://givostreamapp.com/open-source.html#givo-server",
   "downloads": {
-    "macos": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.102/GiVo-Server-macOS-Universal.dmg",
-    "windows": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.102/GiVo-Server-Setup-x64.exe",
-    "windows-arm64": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.102/GiVo-Server-Setup-arm64.exe",
-    "linux-amd64": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.102/GiVo-Server-Linux-amd64.tar.gz",
-    "linux-arm64": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.102/GiVo-Server-Linux-arm64.tar.gz",
-    "docker": "ghcr.io/gjdigitaldev/givo-server:1.0.102"
+    "macos": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.103/GiVo-Server-macOS-Universal.dmg",
+    "windows": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.103/GiVo-Server-Setup-x64.exe",
+    "windows-arm64": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.103/GiVo-Server-Setup-arm64.exe",
+    "linux-amd64": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.103/GiVo-Server-Linux-amd64.tar.gz",
+    "linux-arm64": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.103/GiVo-Server-Linux-arm64.tar.gz",
+    "docker": "ghcr.io/gjdigitaldev/givo-server:1.0.103"
   },
   "sha256": {
-    "linux-amd64": "13941a1c62a2ff5d5100d0bda359fbe1c5fe7ca16462ad44a8cdf9038aa3a233",
-    "linux-arm64": "a3d0d5346cd60d7e984fd741e38834ccdf928933b281c9a59a3389b12491f2b0",
+    "linux-amd64": "33dd629dd0207886f2d8663ac393fae1b79747580d7a7746b41d2c07f183f475",
+    "linux-arm64": "051e9443195d7768e36db5db86d2d0f810a178d7a9fca979021813566d77fea6",
 
-    "windows-arm64": "e95de6446374db4923f8addc13e4b611ae44e28bd3df3df2096153771918f879",
-    "macos": "65b50f49f9882aee2aa3428cd9fdf52edce0c45a981f9ce31cd5bc7f888e5faf",
-    "windows": "6680ea1f00de801c8eb6e46106f22b5d34b47f752335edd977861077725a8ade"
+    "windows-arm64": "8af1984f34bd19a7324762f29fdb487ec9bdba1bcaf824aff03842534c532fa4",
+    "macos": "c4c1838ae35db04d2856cc7adb6f6b0fe8c2204434725e3ac82794bc118ae786",
+    "windows": "b89f741384a389fb78e3532423a8f312329dbbe2d800561a5b2743e5c19bd83e"
   }
 }

@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "version": "1.0",
-  "build": 103,
-  "released": "2026-12-17",
-  "notes": "GiVo Server 1.0 (build 103). New: rename a recording. Choose Rename in the Recordings window on your Mac or PC, or hold the recording in GiVo Stream (build 4031 or later); its files get the new name too, and Use Original Name brings the old one back. Recording: on many channels, when the connection drops, the recording now carries on without the part the provider sends a second time, and its notes say when something may be missing. Recordings you already have are checked in the background, and repeated parts are removed when that can be done exactly; the original is kept for 7 days. Accounts that allow one stream at a time: recordings now go first, and back-to-back recordings start one after the other. Home network: when your server's address changes, GiVo Stream 4031 finds it again by itself. Recordings folder: a recording is no longer removed from your list because its drive is unplugged or doesn't answer. Mac: an update message no longer stops the rest of the app from responding. Security: web pages open on the same computer can no longer control GiVo Server. Source code for the programs included: see https://givostreamapp.com/open-source.html#givo-server",
+  "build": 105,
+  "released": "2026-12-21",
+  "notes": "GiVo Server 1.0 (build 105). Saving movies and episodes: GiVo Server now reads the title from your provider itself, over one connection. When the connection drops or stalls, the save carries on from where it was instead of starting over. A save that is cut short, or that fills the drive, is kept as a partial save, and its notes say how much was saved. The next GiVo Stream update adds Save Again to the title's page: it finishes the save from where it stopped and takes the place of the partial one. Recording: HLS channels, and the catch-up of a program that is still airing, carry on after a short outage without asking the provider for the whole program again. When the recordings drive is unplugged or doesn't answer, a recording waits for it and finishes when it is back, and Record says so clearly when the folder is missing. Commercials: breaks you clear stay cleared, and breaks near the end of a recording are found more often. Updates: Update waits when a recording is about to start, and says why. Rename: renaming a recording that is just starting finishes within 2 minutes. Security: a web page can no longer use up the pairing tries.",
   "downloads": {
-    "macos": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.103/GiVo-Server-macOS-Universal.dmg",
-    "windows": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.103/GiVo-Server-Setup-x64.exe",
-    "windows-arm64": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.103/GiVo-Server-Setup-arm64.exe",
-    "linux-amd64": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.103/GiVo-Server-Linux-amd64.tar.gz",
-    "linux-arm64": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.103/GiVo-Server-Linux-arm64.tar.gz",
-    "docker": "ghcr.io/gjdigitaldev/givo-server:1.0.103"
+    "macos": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.105/GiVo-Server-macOS-Universal.dmg",
+    "windows": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.105/GiVo-Server-Setup-x64.exe",
+    "windows-arm64": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.105/GiVo-Server-Setup-arm64.exe",
+    "linux-amd64": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.105/GiVo-Server-Linux-amd64.tar.gz",
+    "linux-arm64": "https://github.com/gjdigitaldev/givostreamapp.com/releases/download/v1.0.105/GiVo-Server-Linux-arm64.tar.gz",
+    "docker": "ghcr.io/gjdigitaldev/givo-server:1.0.105"
   },
   "sha256": {
-    "linux-amd64": "33dd629dd0207886f2d8663ac393fae1b79747580d7a7746b41d2c07f183f475",
-    "linux-arm64": "051e9443195d7768e36db5db86d2d0f810a178d7a9fca979021813566d77fea6",
+    "linux-amd64": "b66bfe0d7f83fd3b7dddcfbfe3229a736f0b5a7678959937e86171db363c3d21",
+    "linux-arm64": "2ec048ae5852a5019965bf8e0e644b28765d3a2314843f494bc39ad8d2d12e1a",
 
-    "windows-arm64": "8af1984f34bd19a7324762f29fdb487ec9bdba1bcaf824aff03842534c532fa4",
-    "macos": "c4c1838ae35db04d2856cc7adb6f6b0fe8c2204434725e3ac82794bc118ae786",
-    "windows": "b89f741384a389fb78e3532423a8f312329dbbe2d800561a5b2743e5c19bd83e"
+    "windows-arm64": "8e1fa3792822d7498752adab7ebdad4521901ad14841131af9140e84ca111d3c",
+    "macos": "992aab4c2b5dfc6d2c1477e0f8a0bbfa26f09cb7591e1cdb9e60b3469c2b8495",
+    "windows": "cf6578d9b78301339cf0c5292de20d8d18d2c3d391febe3182530dd7ae4a86fd"
   }
 }
